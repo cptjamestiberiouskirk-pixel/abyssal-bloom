@@ -2,6 +2,11 @@
 
 All notable changes to **Abyssal Bloom** are documented in this file.
 
+## [Unreleased]
+
+### Added
+- Rendered Home and Chat theme previews (`docs/home-preview.png`, `docs/chat-preview.png`) embedded in `README.md`.
+
 ## [1.0.0] - 2026-12-21
 
 ### Added

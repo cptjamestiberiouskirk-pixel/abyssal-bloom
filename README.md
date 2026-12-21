@@ -54,9 +54,17 @@ Validate the plugin manifest, theme schema, and assets strictly from the reposit
 agy plugin validate --strict .
 ```
 
-## Screenshots
+## Previews
 
-Maintainers can add Home and Chat preview captures under `docs/` before publishing screenshots here.
+*Rendered previews using the bundled `themes/abyssal-bloom.json` palette and `assets/*.svg` wallpapers with Antigravity's Home fade mask and Chat reading-column layout:*
+
+### Home View
+
+![Abyssal Bloom Home preview](docs/home-preview.png)
+
+### Chat View
+
+![Abyssal Bloom Chat preview](docs/chat-preview.png)
 
 ## License
 
