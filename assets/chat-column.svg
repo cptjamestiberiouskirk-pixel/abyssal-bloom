@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="colVeil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#07111C" stop-opacity="0"/>
+      <stop offset="3.5%" stop-color="#07111C" stop-opacity="0.58"/>
+      <stop offset="7.5%" stop-color="#07111C" stop-opacity="0.87"/>
+      <stop offset="50%" stop-color="#07111C" stop-opacity="0.90"/>
+      <stop offset="92.5%" stop-color="#07111C" stop-opacity="0.87"/>
+      <stop offset="96.5%" stop-color="#07111C" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#07111C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftEdgeBiolum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38E8D8" stop-opacity="0.065"/>
+      <stop offset="65%" stop-color="#38E8D8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#38E8D8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightEdgeBiolum" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#FF85B3" stop-opacity="0.055"/>
+      <stop offset="65%" stop-color="#B892FF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#38E8D8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gutterLineL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38E8D8" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#38E8D8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#B892FF" stop-opacity="0.13"/>
+      <stop offset="82%" stop-color="#38E8D8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#38E8D8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gutterLineR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF85B3" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FF85B3" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#B892FF" stop-opacity="0.13"/>
+      <stop offset="82%" stop-color="#38E8D8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38E8D8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style><![CDATA[
+    @keyframes gutterBreathe {
+      0%, 100% { opacity: 0.66; }
+      50%      { opacity: 1; }
+    }
+    @keyframes edgeBiolumBreathe {
+      0%, 100% { opacity: 0.70; }
+      50%      { opacity: 1; }
+    }
+    .gutter-hairline {
+      animation: gutterBreathe 8.5s ease-in-out infinite;
+    }
+    .edge-biolum {
+      animation: edgeBiolumBreathe 10s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .gutter-hairline, .edge-biolum {
+        animation: none !important;
+        opacity: 0.78;
+      }
+    }
+  ]]></style>
+
+  <!-- Feathered abyssal reading-column shield keeping prose, inline code & fenced blocks legible -->
+  <rect x="0" y="0" width="1000" height="1000" fill="url(#colVeil)"/>
+
+  <!-- Ultra-soft bioluminescent edge washes strictly along outer 0..4% and 96..100% -->
+  <rect class="edge-biolum" x="0" y="0" width="40" height="1000" fill="url(#leftEdgeBiolum)"/>
+  <rect class="edge-biolum" x="960" y="0" width="40" height="1000" fill="url(#rightEdgeBiolum)"/>
+
+  <!-- Whisper-subtle vertical gutter hairlines inside outer 3rem column padding -->
+  <line class="gutter-hairline" x1="20" y1="60" x2="20" y2="940" stroke="url(#gutterLineL)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  <line class="gutter-hairline" x1="980" y1="60" x2="980" y2="940" stroke="url(#gutterLineR)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+</svg>

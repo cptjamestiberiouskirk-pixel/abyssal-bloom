@@ -1,0 +1,62 @@
+{
+  "id": "abyssal-bloom",
+  "label": "Abyssal Bloom",
+  "mode": "dark",
+  "seeds": {
+    "background": "#07111C",
+    "foreground": "#E4F2F7",
+    "primary": "#38E8D8",
+    "primaryForeground": "#041A1C",
+    "codeForeground": "#FF85B3",
+    "sidebar": "#050C15",
+    "card": "#0D1C2B",
+    "homeGlow": "#38E8D826",
+    "border": "#7ADBF024",
+    "cardBorder": "#B892FF30",
+    "link": "#62F2E6",
+    "success": "#5CE6B0",
+    "warning": "#FFBE76",
+    "error": "#FF7A99",
+    "sidebarStrong": "#03080F",
+    "cardStrong": "#112438",
+    "borderStrong": "#7ADBF04F",
+    "cardBorderStrong": "#38E8D866"
+  },
+  "syntax": {
+    "comment": "#7292AC",
+    "punctuation": "#8CB3CC",
+    "property": "#76E6D8",
+    "deleted": "#FF7A99",
+    "inserted": "#5CE6B0",
+    "tag": "#FF7DA8",
+    "constant": "#D3ACFF",
+    "number": "#FF9EC0",
+    "string": "#6EEAB8",
+    "attrName": "#FFBC8A",
+    "builtin": "#9EC5FF",
+    "operator": "#FF96BD",
+    "variable": "#E4F2F7",
+    "attrValue": "#6EEAB8",
+    "keyword": "#C29BFF",
+    "function": "#4CEEE0",
+    "className": "#7CE8FF",
+    "regex": "#5EE6FF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-backdrop.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
