@@ -4,6 +4,11 @@ All notable changes to **Abyssal Bloom** are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- Upgraded `assets/home.svg` and `assets/chat-backdrop.svg` to hybrid CSS-animated SVGs embedding photorealistic alpha-matted RGBA WebP jellyfish sprites (`<= 512 KiB`, zero external dependencies, `prefers-reduced-motion: reduce` support), with broad feathered volumetric caustic rays and sparse parallax marine snow.
+- Deepened pelagic dark surfaces (`#060D16` background, `#040911` sidebar, `#0B1724` card, `#0F2032` cardStrong, `#E6F3F8` foreground) and updated `assets/chat-column.svg` veil to `#060D16`, raising minimum WCAG 2.1 contrast across all pairings to `5.05:1`.
+- Upgraded `assets/logo.svg` to a photorealistic jellyfish medallion and refreshed `docs/home-preview.png` and `docs/chat-preview.png`.
+
 ### Added
 - Rendered Home and Chat theme previews (`docs/home-preview.png`, `docs/chat-preview.png`) embedded in `README.md`.
 

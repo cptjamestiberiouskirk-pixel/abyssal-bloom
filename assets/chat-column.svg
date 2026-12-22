@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
   <defs>
     <linearGradient id="colVeil" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#07111C" stop-opacity="0"/>
-      <stop offset="3.5%" stop-color="#07111C" stop-opacity="0.58"/>
-      <stop offset="7.5%" stop-color="#07111C" stop-opacity="0.87"/>
-      <stop offset="50%" stop-color="#07111C" stop-opacity="0.90"/>
-      <stop offset="92.5%" stop-color="#07111C" stop-opacity="0.87"/>
-      <stop offset="96.5%" stop-color="#07111C" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#07111C" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#060D16" stop-opacity="0"/>
+      <stop offset="3.5%" stop-color="#060D16" stop-opacity="0.58"/>
+      <stop offset="7.5%" stop-color="#060D16" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#060D16" stop-opacity="0.91"/>
+      <stop offset="92.5%" stop-color="#060D16" stop-opacity="0.88"/>
+      <stop offset="96.5%" stop-color="#060D16" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#060D16" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="leftEdgeBiolum" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38E8D8" stop-opacity="0.065"/>
